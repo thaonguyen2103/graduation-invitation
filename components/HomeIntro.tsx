@@ -138,7 +138,7 @@ export default function HomeIntro({ hostInfo, allGuests, initialError }: HomeInt
 
     const startAudio = () => {
       if (audio && audio.paused) {
-        audio.play().catch(() => {});
+        audio.play().catch(() => { });
       }
     };
 
@@ -265,44 +265,6 @@ export default function HomeIntro({ hostInfo, allGuests, initialError }: HomeInt
                   <div className="home-error-banner">
                     <span className="error-icon">😿</span>
                     <span className="error-text">{errorMsg}</span>
-                  </div>
-                )}
-
-                {/* Input Search Form */}
-                <div className="home-input-section">
-                  <input
-                    type="text"
-                    className="home-name-input"
-                    placeholder="Xin hãy nhập tên của bạn..."
-                    value={inputName}
-                    onChange={(e) => {
-                      setInputName(e.target.value);
-                      if (errorMsg) setErrorMsg('');
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter') handleOpen();
-                    }}
-                  />
-                  <button className="home-submit-btn" onClick={handleOpen}>
-                    Mở thiệp của bạn ✨
-                  </button>
-                </div>
-
-                {/* Quick Chips if available */}
-                {allGuests && allGuests.length > 0 && (
-                  <div className="home-quick-chips-wrap">
-                    <span className="home-chips-hint">Hoặc chọn nhanh tên của bạn:</span>
-                    <div className="home-chips-list">
-                      {allGuests.map((g) => (
-                        <button
-                          key={g.id}
-                          className="home-guest-chip"
-                          onClick={() => router.push(`/${g.id}`)}
-                        >
-                          {g.name}
-                        </button>
-                      ))}
-                    </div>
                   </div>
                 )}
 
