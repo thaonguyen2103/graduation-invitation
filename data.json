@@ -1,0 +1,27 @@
+{
+  "myInformation": {
+    "name": "Bơ",
+    "photo": "/img/Bo.png",
+    "title": "BƠ’S GRADUATION",
+    "eventTitle": "Thiệp mời tốt nghiệp của Bơ 🎓",
+    "date": "06/12/2026",
+    "time": "14:00 (Chủ nhật)",
+    "targetDate": "2026-12-06T14:00:00",
+    "location": "Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ, Quận 5",
+    "mapUrl": "https://www.google.com/maps/place/d%C3%A3y+nh%C3%A0+A/@10.7626793,106.6814127,283m/data=!3m1!1e3!4m9!1m2!2m1!1zMTAwIE5ndXnhu4VuIFbEg24gQ-G7qyBUcsaw4budbmcgxJDhuqFpIGjhu41jIEtob2EgaOG7jWMgVOG7sSBuaGnDqm4!3m5!1s0x31752f5e96039f23:0xa73b5492c945afdf!8m2!3d10.7627466!4d106.6818883!16s%2Fg%2F11nmt3t1lc?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "parking": "Bãi xe máy ngay cổng chính (đi thẳng vào bên tay phải) hoặc TTTM Nowzone đối diện.",
+    "parkingShort": "Cổng chính 100 Nguyễn Văn Cừ (xe máy & ô tô)",
+    "phone": "0868793665",
+    "signOff": "XX Bơ",
+    "footerText": "hẹn gặp nha! ♡",
+    "defaultGuestName": "cậu",
+    "defaultMessage": "Cảm ơn cậu đã luôn đồng hành, động viên và chia sẻ cùng mình suốt những năm tháng đại học. Sự hiện diện của cậu là niềm vinh hạnh của mình ♡"
+  },
+  "guests": [
+    {
+      "id": "ck",
+      "name": "Thúi yêu của em",
+      "message": "Mặc dù không đồng hành năm nào với em ở đại học =))) nhưng dù là vai trò gì tại thời điểm này thì em cũng sẽ mời nhé. Em yêu anh"
+    }
+  ]
+}
