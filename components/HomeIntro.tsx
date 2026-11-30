@@ -263,7 +263,6 @@ export default function HomeIntro({ hostInfo, allGuests, initialError }: HomeInt
                 {/* Error Banner if any */}
                 {errorMsg && (
                   <div className="home-error-banner">
-                    <span className="error-icon">😿</span>
                     <span className="error-text">{errorMsg}</span>
                   </div>
                 )}
