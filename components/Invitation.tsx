@@ -223,36 +223,6 @@ const VenueAndParking = ({ hostInfo }: { hostInfo: HostInfo }) => {
   );
 };
 
-/* ================= RANSOM NOTE CHARACTERS ================= */
-interface RansomLetterConfig {
-  char: string;
-  font: string;
-  bg: string;
-  color: string;
-  rotate: string;
-  translateY: string;
-}
-
-const RANSOM_ROW1: RansomLetterConfig[] = [
-  { char: 'B', font: "'Playfair Display', serif", bg: '#181512', color: '#f7efe1', rotate: '-3deg', translateY: '0%' },
-  { char: 'Ơ', font: "'Cinzel', serif", bg: '#faf5eb', color: '#181512', rotate: '2.5deg', translateY: '-2%' },
-  { char: '’', font: "'Old Standard TT', serif", bg: '#ecd8bc', color: '#181512', rotate: '-4deg', translateY: '-4%' },
-  { char: 'S', font: "'Lexend', sans-serif", bg: '#181512', color: '#ffe53cff', rotate: '3deg', translateY: '2%' },
-];
-
-const RANSOM_ROW2: RansomLetterConfig[] = [
-  { char: 'G', font: "'Playfair Display', serif", bg: '#faf5eb', color: '#181512', rotate: '-2.5deg', translateY: '1%' },
-  { char: 'R', font: "'Cinzel', serif", bg: '#181512', color: '#f7efe1', rotate: '2deg', translateY: '-1%' },
-  { char: 'A', font: "'Old Standard TT', serif", bg: '#ecd8bc', color: '#181512', rotate: '-3deg', translateY: '2%' },
-  { char: 'D', font: "'Lexend', sans-serif", bg: '#2b231d', color: '#ffe53cff', rotate: '1.5deg', translateY: '-2%' },
-  { char: 'U', font: "'Playfair Display', serif", bg: '#faf5eb', color: '#181512', rotate: '-2deg', translateY: '0%' },
-  { char: 'A', font: "'Cinzel', serif", bg: '#181512', color: '#f7efe1', rotate: '3deg', translateY: '-1%' },
-  { char: 'T', font: "'Old Standard TT', serif", bg: '#ecd8bc', color: '#181512', rotate: '-1.5deg', translateY: '2%' },
-  { char: 'I', font: "'Lexend', sans-serif", bg: '#181512', color: '#ffffff', rotate: '2deg', translateY: '0%' },
-  { char: 'O', font: "'Playfair Display', serif", bg: '#faf5eb', color: '#181512', rotate: '-3deg', translateY: '-2%' },
-  { char: 'N', font: "'Cinzel', serif", bg: '#181512', color: '#ffe53cff', rotate: '2.5deg', translateY: '1%' },
-];
-
 export default function Invitation({ guest, hostInfo }: InvitationProps) {
   // Exactly 2 pages: 0 = Thiệp mời, 1 = Bức thư
   const [currentPage, setCurrentPage] = useState(0);
@@ -492,42 +462,16 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
               <div className="doily-lace-rim">
                 <div className="doily-inner-card">
                   {/* 1. Header: You're invited to + BƠ’S GRADUATION Ransom Note */}
-                  <div className="original-header-block">
+                  <div className="original-header-block graduation-heading">
                     <p className="hero-subtitle">You’re invited to</p>
-                    <div className="ransom-container" aria-label="Bơ’s Graduation">
-                      <div className="ransom-row r1">
-                        {RANSOM_ROW1.map((item, idx) => (
-                          <span
-                            key={idx}
-                            className="ransom-char"
-                            style={{
-                              fontFamily: item.font,
-                              background: item.bg,
-                              color: item.color,
-                              transform: `rotate(${item.rotate}) translateY(${item.translateY})`,
-                            }}
-                          >
-                            {item.char}
-                          </span>
-                        ))}
+                    <div className="graduation-wordmark" aria-label="Bơ’s Graduation">
+                      <span className="graduation-name">Bơ’s</span>
+                      <div className="graduation-divider" aria-hidden="true">
+                        <span />
+                        <i>✦</i>
+                        <span />
                       </div>
-
-                      <div className="ransom-row r2">
-                        {RANSOM_ROW2.map((item, idx) => (
-                          <span
-                            key={idx}
-                            className="ransom-char"
-                            style={{
-                              fontFamily: item.font,
-                              background: item.bg,
-                              color: item.color,
-                              transform: `rotate(${item.rotate}) translateY(${item.translateY})`,
-                            }}
-                          >
-                            {item.char}
-                          </span>
-                        ))}
-                      </div>
+                      <span className="graduation-subtitle">Graduation</span>
                     </div>
                   </div>
 

@@ -220,27 +220,16 @@ export default function HomeIntro({ hostInfo, allGuests, initialError }: HomeInt
             <div className="doily-lace-rim">
               <div className="doily-inner-card" style={{ padding: '22px 16px 18px', gap: '10px' }}>
                 {/* Header */}
-                <div className="original-header-block">
+                <div className="original-header-block graduation-heading">
                   <p className="hero-subtitle">WELCOME TO</p>
-                  <div className="ransom-container">
-                    <div className="ransom-row r1">
-                      <span className="ransom-char" style={{ fontFamily: "'Playfair Display', serif", background: '#181512', color: '#f7efe1', transform: 'rotate(-3deg)' }}>B</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Cinzel', serif", background: '#faf5eb', color: '#181512', transform: 'rotate(2.5deg)' }}>Ơ</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Old Standard TT', serif", background: '#ecd8bc', color: '#181512', transform: 'rotate(-4deg)' }}>’</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Lexend', sans-serif", background: '#181512', color: '#ffe53cff', transform: 'rotate(3deg)' }}>S</span>
+                  <div className="graduation-wordmark" aria-label="Bơ’s Graduation">
+                    <span className="graduation-name">Bơ’s</span>
+                    <div className="graduation-divider" aria-hidden="true">
+                      <span />
+                      <i>✦</i>
+                      <span />
                     </div>
-                    <div className="ransom-row r2">
-                      <span className="ransom-char" style={{ fontFamily: "'Playfair Display', serif", background: '#faf5eb', color: '#181512' }}>G</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Cinzel', serif", background: '#181512', color: '#f7efe1' }}>R</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Old Standard TT', serif", background: '#ecd8bc', color: '#181512' }}>A</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Lexend', sans-serif", background: '#2b231d', color: '#ffe53cff' }}>D</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Playfair Display', serif", background: '#faf5eb', color: '#181512' }}>U</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Cinzel', serif", background: '#181512', color: '#f7efe1' }}>A</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Old Standard TT', serif", background: '#ecd8bc', color: '#181512' }}>T</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Lexend', sans-serif", background: '#181512', color: '#ffffff' }}>I</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Playfair Display', serif", background: '#faf5eb', color: '#181512' }}>O</span>
-                      <span className="ransom-char" style={{ fontFamily: "'Cinzel', serif", background: '#181512', color: '#ffe53cff' }}>N</span>
-                    </div>
+                    <span className="graduation-subtitle">Graduation</span>
                   </div>
                 </div>
 

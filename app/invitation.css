@@ -704,6 +704,84 @@
   transform: translateY(-2px) scale(1.09) !important;
 }
 
+.graduation-heading {
+  gap: 2px;
+}
+
+.graduation-heading .hero-subtitle {
+  position: relative;
+  margin-bottom: 8px;
+  color: #94735f;
+  font-size: clamp(0.66rem, 1.55svh, 0.78rem);
+  letter-spacing: 0.26em;
+}
+
+.graduation-heading .hero-subtitle::before,
+.graduation-heading .hero-subtitle::after {
+  content: "✦";
+  display: inline-block;
+  margin: 0 0.8em;
+  color: var(--gold-soft);
+  font-size: 0.72em;
+  vertical-align: 0.18em;
+}
+
+.graduation-wordmark {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 0 0 7px;
+}
+
+.graduation-name {
+  color: #5a0a28;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.35rem, 9.5vw, 3.35rem);
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1.05;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75), 0 3px 8px rgba(90, 10, 40, 0.12);
+}
+
+.graduation-divider {
+  display: flex;
+  width: min(68%, 230px);
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #c9a227;
+}
+
+.graduation-divider span {
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, rgba(164, 125, 53, 0.75));
+}
+
+.graduation-divider span:last-child {
+  transform: scaleX(-1);
+}
+
+.graduation-divider i {
+  font-size: 0.7rem;
+  font-style: normal;
+  line-height: 1;
+}
+
+.graduation-subtitle {
+  color: #76553d;
+  font-family: 'Cinzel', 'Old Standard TT', Georgia, serif;
+  font-size: clamp(0.82rem, 3.6vw, 1.08rem);
+  font-weight: 700;
+  letter-spacing: 0.31em;
+  line-height: 1.35;
+  padding-left: 0.31em;
+  text-transform: uppercase;
+}
+
 /* ============================================================
    MIDDLE STAGE — Photo + Text
    ============================================================ */
