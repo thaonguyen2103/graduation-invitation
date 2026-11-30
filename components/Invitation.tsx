@@ -224,10 +224,11 @@ const VenueAndParking = ({ hostInfo }: { hostInfo: HostInfo }) => {
 };
 
 export default function Invitation({ guest, hostInfo }: InvitationProps) {
-  // Exactly 2 pages: 0 = Thiệp mời, 1 = Bức thư
+  // Exactly 2 pages: 0 = Thiệp mời, 1 = Thời gian và địa điểm
   const [currentPage, setCurrentPage] = useState(0);
+  const [isNoteRevealed, setIsNoteRevealed] = useState(false);
 
-  // Tab switcher inside Page 0: 0 = Cuốn Lịch, 1 = Địa Điểm & Bãi Xe
+  // Tab switcher on Page 1: 0 = Cuốn Lịch, 1 = Địa Điểm & Bãi Xe
   const [activeInfoTab, setActiveInfoTab] = useState<0 | 1>(0);
 
   // Always on background music
@@ -484,41 +485,45 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
                     <div className="original-inv-text">
                       <span>Mời </span>
                       <b>{guest.name}</b>
-                      <span>đến tham dự lễ tốt nghiệp của em Bơ</span>
+                      <span>đến tham dự lễ tốt nghiệp của Bơ ♡</span>
                     </div>
                   </div>
 
-                  {/* 3. Event Information Section: Cuốn Lịch & Địa Điểm / Bãi Đỗ Xe (Fixed Swiping & Clear Tabs) */}
-                  <div className="event-info-container">
-                    <div className="info-tab-pills">
-                      <button
-                        className={`tab-pill-btn ${activeInfoTab === 0 ? 'active' : ''}`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setActiveInfoTab(0);
-                        }}
+                  <button
+                    type="button"
+                    className={`invitation-note-flip ${isNoteRevealed ? 'is-revealed' : ''}`}
+                    onClick={() => setIsNoteRevealed((revealed) => !revealed)}
+                    aria-expanded={isNoteRevealed}
+                    aria-label={
+                      isNoteRevealed
+                        ? `Úp lời nhắn riêng gửi ${guest.name}`
+                        : `Mở lời nhắn riêng gửi ${guest.name}`
+                    }
+                  >
+                    <span className="invitation-note-flip-inner">
+                      <span
+                        className="invitation-note-face invitation-note-cover"
+                        aria-hidden={isNoteRevealed}
                       >
-                        Thời gian
-                      </button>
-                      <button
-                        className={`tab-pill-btn ${activeInfoTab === 1 ? 'active' : ''}`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setActiveInfoTab(1);
-                        }}
+                        <span className="invitation-note-cover-seal" aria-hidden="true">✦</span>
+                        <span className="invitation-note-cover-title">LỜI NHẮN RIÊNG</span>
+                        <span className="invitation-note-cover-to">Gửi {guest.name}</span>
+                        <span className="invitation-note-cover-hint">CHẠM ĐỂ MỞ THƯ</span>
+                      </span>
+                      <span
+                        className="invitation-note-face invitation-note-letter"
+                        aria-hidden={!isNoteRevealed}
                       >
-                        Địa Điểm & Bãi Xe
-                      </button>
-                    </div>
-
-                    <div className="info-tab-display">
-                      {activeInfoTab === 0 ? (
-                        <MiniCalendar hostInfo={hostInfo} />
-                      ) : (
-                        <VenueAndParking hostInfo={hostInfo} />
-                      )}
-                    </div>
-                  </div>
+                        <span className="invitation-note-label">✦ LỜI NHẮN RIÊNG ✦</span>
+                        <span className="invitation-personal-message">
+                          {guest.message || hostInfo.defaultMessage}
+                        </span>
+                        <span className="letter-sign-row">
+                          <span className="letter-sign-calligraphy">{hostInfo.signOff || 'XX Bơ'}</span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
                 </div>
               </div>
 
@@ -530,12 +535,12 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
                   setCurrentPage(1);
                 }}
               >
-                <span>‹ vuốt xem thư riêng của Bơ ›</span>
+                <span>‹ vuốt xem thời gian & địa điểm ›</span>
               </div>
             </div>
           </div>
 
-          {/* ================= PAGE 1: PERSONALIZED LACE LETTER ================= */}
+          {/* ================= PAGE 1: EVENT DETAILS ================= */}
           <div
             className="inv-page"
             style={{
@@ -552,20 +557,44 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
               <GoldFoilStar className="star-br-1" />
 
               <div className="doily-lace-rim">
-                <div className="doily-inner-card" style={{ padding: '24px 18px 20px' }}>
-                  <div className="label-from" style={{ marginBottom: 6, letterSpacing: '0.15em' }}>
-                    ✦ A NOTE FOR YOU ✦
+                <div className="doily-inner-card" style={{ padding: '24px 18px 20px', gap: 12 }}>
+                  <div className="label-from" style={{ marginBottom: 2, letterSpacing: '0.15em' }}>
+                    ✦ THÔNG TIN BUỔI LỄ ✦
                   </div>
 
-                  <div className="letter-salutation">
-                    Thân gửi <u>{guest.name}</u>,
-                  </div>
+                  <div className="event-info-container">
+                    <div className="info-tab-pills" role="tablist" aria-label="Thông tin buổi lễ">
+                      <button
+                        className={`tab-pill-btn ${activeInfoTab === 0 ? 'active' : ''}`}
+                        role="tab"
+                        aria-selected={activeInfoTab === 0}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setActiveInfoTab(0);
+                        }}
+                      >
+                        Thời gian
+                      </button>
+                      <button
+                        className={`tab-pill-btn ${activeInfoTab === 1 ? 'active' : ''}`}
+                        role="tab"
+                        aria-selected={activeInfoTab === 1}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setActiveInfoTab(1);
+                        }}
+                      >
+                        Địa Điểm & Bãi Xe
+                      </button>
+                    </div>
 
-                  {/* Personalized guest message */}
-                  <p className="letter-personal-msg">{guest.message}</p>
-
-                  <div className="letter-sign-row">
-                    <div className="letter-sign-calligraphy">{hostInfo.signOff || 'XX Bơ'}</div>
+                    <div className="info-tab-display" role="tabpanel">
+                      {activeInfoTab === 0 ? (
+                        <MiniCalendar hostInfo={hostInfo} />
+                      ) : (
+                        <VenueAndParking hostInfo={hostInfo} />
+                      )}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -577,7 +606,7 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
                   setCurrentPage(0);
                 }}
               >
-                <span>‹ quay lại thiệp mời ›</span>
+                <span>‹ quay lại thiệp và lời nhắn ›</span>
               </div>
             </div>
           </div>

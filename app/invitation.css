@@ -244,7 +244,7 @@
 .disco-hanger {
   position: absolute;
   top: 0;
-  left: 15%;
+  left: 10%;
   z-index: 20;
   pointer-events: none;
   display: flex;
@@ -885,6 +885,173 @@
   text-underline-offset: 3px;
   word-break: break-word;
   margin: 1px 0;
+}
+
+.invitation-note-flip {
+  width: 100%;
+  max-width: 410px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  perspective: 1200px;
+  text-align: left;
+}
+
+.invitation-note-flip:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 4px;
+}
+
+.invitation-note-flip-inner {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 760ms var(--ease-spring);
+}
+
+.invitation-note-flip.is-revealed .invitation-note-flip-inner {
+  transform: rotateY(180deg);
+}
+
+.invitation-note-face {
+  position: relative;
+  grid-area: 1 / 1;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid rgba(180, 140, 80, 0.72);
+  border-radius: 10px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow:
+    0 3px 8px rgba(90, 10, 40, 0.16),
+    inset 0 0 0 4px rgba(212, 175, 55, 0.08);
+  overflow: hidden;
+}
+
+.invitation-note-cover {
+  min-height: 158px;
+  align-items: center;
+  padding: 16px;
+  border-color: rgba(212, 175, 55, 0.86);
+  background:
+    radial-gradient(circle at 50% 40%, rgba(128, 40, 66, 0.95), transparent 62%),
+    linear-gradient(145deg, #65152f, #3e081d 76%);
+  color: #f7ecd5;
+  text-align: center;
+}
+
+.invitation-note-cover::before,
+.invitation-note-letter::before {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(212, 175, 55, 0.48);
+  border-radius: 6px;
+  content: "";
+  pointer-events: none;
+}
+
+.invitation-note-cover-seal {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 8px;
+  place-items: center;
+  border: 1px solid rgba(240, 218, 164, 0.82);
+  border-radius: 50%;
+  color: #f0daa4;
+  font-size: 0.9rem;
+}
+
+.invitation-note-cover-title {
+  font-family: 'Cinzel', 'Old Standard TT', Georgia, serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.invitation-note-cover-to {
+  max-width: 95%;
+  margin-top: 6px;
+  color: #f1dba9;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+
+.invitation-note-cover-hint {
+  margin-top: 11px;
+  color: rgba(247, 236, 213, 0.75);
+  font-family: 'Lexend', sans-serif;
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.invitation-note-letter {
+  padding: 14px 18px 10px;
+  transform: rotateY(180deg);
+  background: linear-gradient(145deg, #fffdf7, #f3ead8);
+  color: var(--ink-dark);
+}
+
+.invitation-note-letter::before {
+  border-color: rgba(180, 148, 108, 0.32);
+}
+
+.invitation-note-label {
+  margin-bottom: 7px;
+  color: #94735f;
+  font-family: 'Cinzel', 'Old Standard TT', Georgia, serif;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: center;
+}
+
+.invitation-note-salutation {
+  color: var(--ink-dark);
+  font-family: 'Playpen Sans', cursive, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.invitation-note-salutation b {
+  display: inline;
+  color: var(--rose-deep);
+  font-size: 1em;
+  text-decoration: underline var(--gold-bright) 1.5px;
+  text-underline-offset: 3px;
+}
+
+.invitation-personal-message {
+  margin: 5px 0 0;
+  color: var(--ink-mid);
+  font-family: 'Playpen Sans', cursive, sans-serif;
+  font-size: clamp(0.68rem, 1.45svh, 0.82rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+.invitation-note-letter .letter-sign-row {
+  margin-top: 8px;
+  padding-top: 5px;
+}
+
+.invitation-note-letter .letter-sign-calligraphy {
+  font-size: 1.45rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .invitation-note-flip-inner {
+    transition-duration: 1ms;
+  }
 }
 
 /* ============================================================
