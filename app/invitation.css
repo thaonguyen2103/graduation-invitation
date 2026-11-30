@@ -244,7 +244,7 @@
 .disco-hanger {
   position: absolute;
   top: 0;
-  right: 8%;
+  left: 15%;
   z-index: 20;
   pointer-events: none;
   display: flex;
@@ -271,7 +271,7 @@
 }
 
 .disco-ball {
-  width: clamp(100px, 20vw, 100px);
+  width: clamp(120px, 20vw, 100px);
   aspect-ratio: 1;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
   animation: discoGleam 3s ease-in-out infinite alternate;
@@ -1197,8 +1197,8 @@
 }
 
 .letter-salutation {
-  font-family: 'Pinyon Script', 'Great Vibes', cursive;
-  font-size: 1.9rem;
+  font-family: 'Playpen Sans', cursive, sans-serif;
+  font-size: 1.5rem;
   color: var(--ink-dark);
   margin-bottom: 8px;
   text-align: left;
@@ -1206,7 +1206,7 @@
 }
 
 .letter-salutation u {
-  text-decoration: underline wavy var(--gold-bright) 1.5px;
+  text-decoration: underline var(--gold-bright) 1.5px;
   text-underline-offset: 4px;
 }
 
@@ -1215,7 +1215,7 @@
   font-size: 0.9rem;
   line-height: 1.7;
   color: var(--ink-mid);
-  text-align: left;
+  text-align: center;
   white-space: pre-wrap;
   word-break: break-word;
   min-height: 80px;

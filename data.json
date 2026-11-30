@@ -5,8 +5,8 @@
     "title": "BƠ’S GRADUATION",
     "eventTitle": "Thiệp mời tốt nghiệp của Bơ 🎓",
     "date": "06/12/2026",
-    "time": "14:00 (Chủ nhật)",
-    "targetDate": "2026-12-06T14:00:00",
+    "time": "16:00 - 17:00",
+    "targetDate": "2026-12-06T16:00:00",
     "location": "Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ, Quận 5",
     "mapUrl": "https://www.google.com/maps/place/d%C3%A3y+nh%C3%A0+A/@10.7626793,106.6814127,283m/data=!3m1!1e3!4m9!1m2!2m1!1zMTAwIE5ndXnhu4VuIFbEg24gQ-G7qyBUcsaw4budbmcgxJDhuqFpIGjhu41jIEtob2EgaOG7jWMgVOG7sSBuaGnDqm4!3m5!1s0x31752f5e96039f23:0xa73b5492c945afdf!8m2!3d10.7627466!4d106.6818883!16s%2Fg%2F11nmt3t1lc?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "parking": "Bãi xe máy ngay cổng chính (đi thẳng vào bên tay phải) hoặc TTTM Nowzone đối diện.",
@@ -32,6 +32,51 @@
       "id": "him-thi",
       "name": "Him Thi rắn độc",
       "message": "Cảm ơn cốt rắn vì luôn bên cạnh, cùng nhau lớn lên và vui đùa yêu thương thắm thiết. Giờ là lúc tôi trưởng thành kkkk"
+    },
+    {
+      "id": "na",
+      "name": "Trần Na",
+      "message": "Mời vk tới dự lễ tốt nghiệp và chụp hình đẹp cùng Thảo Bơ. Cảm ơn vk luôn kề bên sát cánh những ngày stress và khó khăn của tui. Mãi yêu vk ♡"
+    },
+    {
+      "id": "nhi",
+      "name": "Nhi Nguyễn",
+      "message": "Mời vk tới dự lễ tốt nghiệp và chụp hình đẹp cùng Thảo Bơ. Cảm ơn vk luôn kề bên sát cánh những ngày stress và khó khăn của tui. Mãi yêu vk ♡"
+    },
+    {
+      "id": "ly",
+      "name": "Ly kawaiiest",
+      "message": "Mời vk tới dự lễ tốt nghiệp và chụp hình đẹp cùng Thảo Bơ. Cảm ơn vk luôn kề bên sát cánh những ngày stress và khó khăn của tui. Mãi yêu vk ♡"
+    },
+    {
+      "id": "bui-hai",
+      "name": "Bùi Hải",
+      "message": "Mời vk tới dự lễ tốt nghiệp và chụp hình đẹp cùng Thảo Bơ. Cảm ơn vk luôn kề bên sát cánh những ngày stress và khó khăn của tui. Mãi yêu vk ♡"
+    },
+    {
+      "id": "pantry-team",
+      "name": "Tò te tí bao gồm Phạm Ivy, Trọng Momo, Anh Hào, anh Tài, bạn Sang",
+      "message": "Mời gia đình mình tới dự lễ tốt nghiệp của key member. Cảm ơn gia đình mình luôn hài hước và support kiến thức lẫn tinh thần. Những đồng nghiệp rắn tuyệt vời"
+    },
+    {
+      "id": "Tom",
+      "name": "Tom 10 năm",
+      "message": "Mời bạn thân 10 năm tới dự lễ tốt nghiệp và chụp ảnh tặng quà cho tao."
+    },
+    {
+      "id": "minh-quan",
+      "name": "Minh Quân 9/7 NTP",
+      "message": "Cảm ơn vì mới xuất hiện gần đây và đồng hành 0 tháng năm ở đại học của em =)) Nhưng sự xuất hiện của anh cũng vui."
+    },
+    {
+      "id": "nhan-tran",
+      "name": "Nhẫn Trần 9/7 NTP",
+      "message": "Cảm ơn vì mới xuất hiện gần đây và đồng hành 0 tháng năm ở đại học của em =)) Nhưng sự xuất hiện của anh cũng vui."
+    },
+    {
+      "id": "nhan",
+      "name": "Chị Nhàn iu",
+      "message": "Em mời chị iu tới lễ tốt nghiệp của em nhá. Cảm ơn chị đã đồng hành, tâm sự và nô đùa cùng em để em lớn lên và trưởng thành hơn hihi."
     }
   ]
 }

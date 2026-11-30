@@ -121,7 +121,7 @@ const BottomCatIllustration = () => (
 );
 
 /* ================= CUỐN LỊCH (MINI CALENDAR DECEMBER 2026) ================= */
-const MiniCalendar = () => {
+const MiniCalendar = ({ hostInfo }: { hostInfo: HostInfo }) => {
   const daysHeader = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
   // Dec 2026: 1st is Tuesday
   const calendarRows = [
@@ -144,7 +144,7 @@ const MiniCalendar = () => {
         <span className="lich-binder-ring" />
       </div>
       <div className="lich-event-footnote">
-        <div className="lich-time-big">14:00</div>
+        <div className="lich-time-big">{hostInfo.time}</div>
         <div className="lich-date-big">Chủ Nhật, 06/12/2026</div>
       </div>
       <div className="lich-grid-header">
@@ -540,7 +540,7 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
                     <div className="original-inv-text">
                       <span>Mời </span>
                       <b>{guest.name}</b>
-                      <span>đến chúc mừng Bơ và chụp thật nhiều ảnh xinh cùng Bơ trong ngày tốt nghiệp ♡</span>
+                      <span>đến tham dự lễ tốt nghiệp của em Bơ</span>
                     </div>
                   </div>
 
@@ -569,7 +569,7 @@ export default function Invitation({ guest, hostInfo }: InvitationProps) {
 
                     <div className="info-tab-display">
                       {activeInfoTab === 0 ? (
-                        <MiniCalendar />
+                        <MiniCalendar hostInfo={hostInfo} />
                       ) : (
                         <VenueAndParking hostInfo={hostInfo} />
                       )}
